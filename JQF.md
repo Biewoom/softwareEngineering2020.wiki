@@ -1,9 +1,8 @@
 ## Maven pom.xml setting.
 
 ## Add CalendarGenerator and CalendarTest.
-```
-package calendar;
-
+**CalendarGenerator**
+```java
 import java.util.TimeZone;
 
 import com.pholser.junit.quickcheck.generator.GenerationStatus;
