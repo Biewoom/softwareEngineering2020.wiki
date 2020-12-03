@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8ade7842-50fd-47b0-a1cf-65048fcec55c" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/img/FuzzTesting.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/fuzzTestResult.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/reproduceResult.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/Gzoltar_Result.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/Gzoltar_result2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/packageResult.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/JQF.md" beforeDir="false" afterPath="$PROJECT_DIR$/JQF.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Gzoltar.md" beforeDir="false" afterPath="$PROJECT_DIR$/Gzoltar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +50,21 @@
       <recent name="$PROJECT_DIR$/pdf" />
     </key>
   </component>
+  <component name="RunManager">
+    <configuration default="true" type="ArquillianTestNG" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -59,7 +74,7 @@
       <option name="presentableId" value="Default" />
       <updated>1606974270464</updated>
       <workItem from="1606974271504" duration="2339000" />
-      <workItem from="1606984896767" duration="2372000" />
+      <workItem from="1606984896767" duration="4731000" />
     </task>
     <servers />
   </component>
