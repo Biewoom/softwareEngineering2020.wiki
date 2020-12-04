@@ -5,11 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8ade7842-50fd-47b0-a1cf-65048fcec55c" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/img/Gzoltar_Result.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/Gzoltar_result2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/packageResult.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/FinalResult.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/PatchGenerator.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/simpleConfig.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/sketchFixResult.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Gzoltar.md" beforeDir="false" afterPath="$PROJECT_DIR$/Gzoltar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sketchFix.md" beforeDir="false" afterPath="$PROJECT_DIR$/sketchFix.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,7 +75,7 @@
       <option name="presentableId" value="Default" />
       <updated>1606974270464</updated>
       <workItem from="1606974271504" duration="2339000" />
-      <workItem from="1606984896767" duration="4731000" />
+      <workItem from="1606984896767" duration="8271000" />
     </task>
     <servers />
   </component>
