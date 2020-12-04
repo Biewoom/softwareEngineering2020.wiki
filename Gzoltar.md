@@ -172,6 +172,6 @@ Let look into one of them.
 
 ![img](./img/Gzoltar_result2.png)
 
-As we can see, The most suspicious Fault line is **GregorianCalendar[line-11 ~ line-14]**
+As we can see, The most suspicious Fault line is **CalendarLogic[line-11 ~ line-14]**
 
 Remember these result, we will use it at sketchFix.
