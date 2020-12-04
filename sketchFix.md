@@ -39,7 +39,6 @@ Add below testCode which is same as gzoltarTestCode to (/test/java/sketchFix/Cal
         assertTrue(cal.get(YEAR) + " should be a leap year", CalendarLogic.isLeapYear(cal));
     }
 ```
-Add below 
 
 ## Add and amend SketchFix
 According to previous Gzoltar's result.<br>
